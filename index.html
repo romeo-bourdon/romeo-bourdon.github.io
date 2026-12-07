@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roméo Bourdon</title>
+<meta name="description" content="Élève-ingénieur Centrale Lille et M1 Mathématiques. Projets de recherche en finance quantitative et data science.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#fbfbfc; --surface:#ffffff; --sunk:#f1f2f4;
+  --ink:#15181d; --muted:#5d646f; --line:#e0e2e6;
+  --accent:#12605c; --accent-soft:#e6f0ef;
+  --serif:'Source Serif 4',Georgia,serif;
+  --sans:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#101317; --surface:#171b21; --sunk:#1e232a;
+  --ink:#e9ecf0; --muted:#98a1ad; --line:#2a303a;
+  --accent:#5bbdb3; --accent-soft:#16302e;
+  color-scheme:dark;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.6}
+.wrap{max-width:720px;margin:0 auto;padding:clamp(32px,7vw,64px) max(20px,env(safe-area-inset-left,0px)) 72px}
+h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.15;text-wrap:balance}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+a:hover{border-bottom-color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+/* ---------- en-tête ---------- */
+h1{font-size:clamp(32px,6.5vw,44px);font-weight:700;letter-spacing:-.015em}
+.pitch{font-size:clamp(17px,2.6vw,19px);color:var(--ink);margin:14px 0 0;max-width:60ch}
+.pitch b{font-weight:600;color:var(--accent)}
+.contact{display:flex;flex-wrap:wrap;gap:6px 18px;margin:22px 0 0;font-size:14.5px;font-family:var(--mono);color:var(--muted)}
+.contact a{color:var(--muted);border-bottom-color:var(--line)}
+.contact a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+hr{border:0;border-top:1px solid var(--line);margin:44px 0}
+
+/* ---------- projets ---------- */
+.sec-label{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 20px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.proj-body{padding:clamp(20px,4vw,30px)}
+.proj h2{font-size:clamp(21px,3.6vw,26px);font-weight:600;letter-spacing:-.01em}
+.tagline{color:var(--muted);font-size:14.5px;font-family:var(--mono);margin:9px 0 0}
+.finding{margin:18px 0 0;padding:14px 16px;background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:0 3px 3px 0;font-size:15.5px}
+.finding b{font-weight:600}
+figure{margin:22px 0 0}
+figure img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line);border-radius:3px;background:#fff}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px;font-family:var(--mono);line-height:1.45}
+.what{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:7px;font-size:15px}
+.what li{padding-left:19px;position:relative}
+.what li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:1.5px;background:var(--accent)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+.links a{font-family:var(--mono);font-size:13.5px;padding:8px 14px;border:1px solid var(--line);border-radius:3px;color:var(--ink);background:var(--sunk);transition:border-color .15s,color .15s}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+.links a.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.links a.primary:hover{color:#fff;opacity:.88}
+.note{font-size:13.5px;color:var(--muted);margin:16px 0 0;font-style:italic}
+
+/* ---------- parcours ---------- */
+.cv{display:grid;gap:14px;margin-top:20px}
+.row{display:grid;grid-template-columns:138px 1fr;gap:16px;align-items:baseline}
+.row .when{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+.row .what-txt{font-size:15.5px;min-width:0}
+.row b{font-weight:600}
+@media(max-width:560px){.row{grid-template-columns:1fr;gap:3px}}
+
+footer{margin-top:54px;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);font-family:var(--mono)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Roméo Bourdon</h1>
+  <p class="pitch">Élève-ingénieur à l'École Centrale de Lille, en double cursus avec un M1 de Mathématiques à l'Université de Lille. Semestre d'échange à l'EPFL de février à juillet 2027. Je cherche une <b>césure de 6 mois à partir de septembre 2027</b> — finance quantitative, risques, data science.</p>
+
+  <div class="contact">
+    <span>romeo.bourdonpro@gmail.com</span>
+    <a href="https://www.linkedin.com/in/romeo-bourdon">LinkedIn</a>
+    <a href="https://github.com/romeo-bourdon">GitHub</a>
+    <a href="cv/Romeo_Bourdon_CV_FR.pdf">CV (FR)</a>
+    <a href="cv/Romeo_Bourdon_CV_EN.pdf">CV (EN)</a>
+  </div>
+
+  <hr>
+
+  <p class="sec-label">Travaux</p>
+
+  <article class="proj">
+    <div class="proj-body">
+      <h2>Les marchés de prédiction sur la température sont-ils efficients ?</h2>
+      <p class="tagline">Étude pré-enregistrée · avril – novembre 2026 · Python</p>
+
+      <p class="finding"><b>79 217 snapshots de prix, 1 635 villes-jours, 14 villes.</b> Le marché ressort bien calibré hors échantillon (pente 1,08 ; IC 95 % 1,00–1,17) et bat un mélange débiaisé d'ensembles météo publics au score de Brier (0,062 contre 0,072). Aucune des six hypothèses d'inefficience pré-enregistrées ne survit sur la moitié test.</p>
+
+      <figure>
+        <img src="calibration.png" alt="Courbe de fiabilité des prix de marché sur la moitié test : la fréquence réalisée suit la diagonale sur toute la plage de prix.">
+        <figcaption>Fiabilité des prix de marché, moitié test. Aucun intervalle de prix entre 0 et 90 % ne s'écarte significativement de sa fréquence réalisée.</figcaption>
+      </figure>
+
+      <ul class="what">
+        <li>Six hypothèses, leurs métriques et leurs seuils <b>pré-enregistrés et commités</b> avant toute analyse de la moitié test</li>
+        <li>Séparation chronologique exploration / test ; corrélation des rendements entre les deux moitiés : <b>0,01</b></li>
+        <li>Contrôle du taux de fausses découvertes (Benjamini–Hochberg, q = 10 %) sur 164 à 168 segments</li>
+        <li>Erreurs-types clusterisées par date cible, les villes d'un même jour partageant leur régime météo</li>
+        <li>Exécution au ask et jamais au mid — ce seul point fait disparaître le biais favori-outsider</li>
+        <li>Réplication de la règle de résolution officielle sur les observations de 17 stations : 1,1 % de désaccord</li>
+      </ul>
+
+      <div class="links">
+        <a class="primary" href="https://github.com/romeo-bourdon/polymarket-weather/blob/main/docs/SUMMARY_EN.md">Rapport — 2 pages (EN)</a>
+        <a href="https://github.com/romeo-bourdon/polymarket-weather/blob/main/docs/RAPPORT_V2.md">Rapport complet (FR)</a>
+        <a href="https://github.com/romeo-bourdon/polymarket-weather/blob/main/docs/PREREG.md">Pré-enregistrement</a>
+        <a href="https://github.com/romeo-bourdon/polymarket-weather">Code</a>
+      </div>
+
+      <p class="note">Recherche uniquement : aucun ordre réel n'a jamais été passé.</p>
+    </div>
+  </article>
+
+  <!-- ============================================================
+       BLOC À DUPLIQUER POUR LE PROJET SUIVANT (Hi!ckathon, puis TIPE).
+       Décommente, remplace les textes, mets une figure dans img/.
+       Garde la même structure : titre → résultat → figure → méthode → liens.
+
+  <article class="proj" style="margin-top:22px">
+    <div class="proj-body">
+      <h2>Titre sous forme de question ou de résultat</h2>
+      <p class="tagline">Contexte · dates · outils</p>
+      <p class="finding"><b>Le chiffre qui compte.</b> Une ou deux phrases : ce qui a été mesuré et ce qui en ressort.</p>
+      <figure>
+        <img src="img/nom-de-la-figure.png" alt="Description de ce que montre la figure.">
+        <figcaption>Légende : ce que le lecteur doit y voir.</figcaption>
+      </figure>
+      <ul class="what">
+        <li>Choix de méthode n° 1</li>
+        <li>Choix de méthode n° 2</li>
+      </ul>
+      <div class="links">
+        <a class="primary" href="#">Rapport</a>
+        <a href="#">Code</a>
+      </div>
+    </div>
+  </article>
+  ============================================================ -->
+
+  <hr>
+
+  <p class="sec-label">Parcours</p>
+  <div class="cv">
+    <div class="row"><span class="when">2027</span><span class="what-txt"><b>EPFL</b>, Lausanne — semestre d'échange, février à juillet. Optimisation pour l'apprentissage automatique, séries temporelles, théorie statistique, martingales en mathématiques financières, produits dérivés.</span></div>
+    <div class="row"><span class="when">2025 – 2028</span><span class="what-txt"><b>École Centrale de Lille</b> — cycle ingénieur généraliste.</span></div>
+    <div class="row"><span class="when">2025 – 2027</span><span class="what-txt"><b>Université de Lille</b> — Licence de Mathématiques (mention bien, 2026), puis M1 de Mathématiques en parallèle du cursus ingénieur.</span></div>
+    <div class="row"><span class="when">2022 – 2025</span><span class="what-txt"><b>CPGE MP</b>, lycée Alphonse Daudet, Nîmes.</span></div>
+    <div class="row"><span class="when">Été 2026</span><span class="what-txt"><b>Crédit Agricole Languedoc</b> — service crédit aux particuliers.</span></div>
+    <div class="row"><span class="when">Début 2026</span><span class="what-txt"><b>Crédit Agricole Nord de France</b>, Banque Privée — proposition d'investissement structurée de 800 k€, modélisation de scénarios de performance à 1 et 5 ans.</span></div>
+  </div>
+
+  <footer>
+    Page mise à jour en décembre 2026 · <a href="https://github.com/romeo-bourdon">github.com/romeo-bourdon</a>
+  </footer>
+
+</div>
+</body>
+</html>
