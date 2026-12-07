@@ -82,8 +82,8 @@ footer{margin-top:54px;padding-top:22px;border-top:1px solid var(--line);font-si
     <span>romeo.bourdonpro@gmail.com</span>
     <a href="https://www.linkedin.com/in/romeo-bourdon">LinkedIn</a>
     <a href="https://github.com/romeo-bourdon">GitHub</a>
-    <a href="cv/Romeo_Bourdon_CV_FR.pdf">CV (FR)</a>
-    <a href="cv/Romeo_Bourdon_CV_EN.pdf">CV (EN)</a>
+    <a href="Romeo_Bourdon_CV_FR.pdf">CV (FR)</a>
+    <a href="Romeo_Bourdon_CV_EN.pdf">CV (EN)</a>
   </div>
 
   <hr>
@@ -122,31 +122,56 @@ footer{margin-top:54px;padding-top:22px;border-top:1px solid var(--line);font-si
     </div>
   </article>
 
-  <!-- ============================================================
-       BLOC À DUPLIQUER POUR LE PROJET SUIVANT (Hi!ckathon, puis TIPE).
-       Décommente, remplace les textes, mets une figure dans img/.
-       Garde la même structure : titre → résultat → figure → méthode → liens.
-
   <article class="proj" style="margin-top:22px">
     <div class="proj-body">
-      <h2>Titre sous forme de question ou de résultat</h2>
-      <p class="tagline">Contexte · dates · outils</p>
-      <p class="finding"><b>Le chiffre qui compte.</b> Une ou deux phrases : ce qui a été mesuré et ce qui en ressort.</p>
+      <h2>Le pouls émotionnel de la démocratie</h2>
+      <p class="tagline">Hi!ckathon #7 · Hi! PARIS, ENSTA Paris · novembre 2026 · équipe de 5</p>
+
+      <p class="finding"><b>1,24 million de discours parlementaires</b> des Communes, du Congrès américain, de l'Assemblée nationale et du Sénat. Des ensembles TabM supervisés sur EmoBank atteignent une corrélation de concordance de <b>0,65 en valence et 0,72 en intensité</b>, sur CPU seul et sans aucun modèle de langue pré-entraîné.</p>
+
       <figure>
-        <img src="img/nom-de-la-figure.png" alt="Description de ce que montre la figure.">
-        <figcaption>Légende : ce que le lecteur doit y voir.</figcaption>
+        <img src="hickathon.png" alt="Schéma du pipeline : texte des discours et annotateurs d'émotion, jeux de variables, ensembles TabM supervisés sur EmoBank, puis analyse temporelle en tendances, élections, anomalies et cycles.">
+        <figcaption>Le pipeline de bout en bout. Les annotateurs sont entraînés de zéro sur des corpus publics ; aucune étiquette de la compétition n'est utilisée à aucun stade.</figcaption>
       </figure>
+
       <ul class="what">
-        <li>Choix de méthode n° 1</li>
-        <li>Choix de méthode n° 2</li>
+        <li>Deux annotateurs TF-IDF entraînés de zéro sur GoEmotions et sur 105 000 avis Yelp, pour enrichir les 214 variables fournies</li>
+        <li>Deux ponts indépendants pour ramener le français à l'échelle anglaise : CatBoost sur traduction, et distillation sur 250 000 paires Europarl</li>
+        <li>15 modèles TabM par cible (5 folds × 3 graines), perte mixte MSE et CCC, réglage par Optuna</li>
+        <li>Analyse temporelle : STL robuste, tendances OLS–Newey-West, étude d'événement électoral contre <b>1 000 dates placebo</b>, périodogramme de Lomb-Scargle</li>
+        <li>138 mois anormaux détectés, dont 73 rattachés à un événement historique documenté</li>
       </ul>
+
+      <p class="note">Mon rôle : co-auteur de l'article, en charge de la restitution des résultats et du pitch final.</p>
+
       <div class="links">
-        <a class="primary" href="#">Rapport</a>
-        <a href="#">Code</a>
+        <a class="primary" href="hickathon-paper.pdf">Article scientifique</a>
       </div>
     </div>
   </article>
-  ============================================================ -->
+
+  <article class="proj" style="margin-top:22px">
+    <div class="proj-body">
+      <h2>PhysioLink — corriger le geste entre deux séances de kiné</h2>
+      <p class="tagline">Vibe Coding Arena II · Tech for Good, EuraTechnologies · décembre 2026 · 48 h</p>
+
+      <p class="finding"><b>76 % des patients ne font pas tous leurs exercices à domicile, et deux semaines après la démonstration un sur quatre seulement fait encore le bon geste.</b> PhysioLink filme l'exercice de référence chez le kiné, puis guide le patient chez lui par la caméra : angle du genou en direct, validation de chaque répétition, et synthèse automatique renvoyée au praticien.</p>
+
+      <figure>
+        <img src="physiolink.png" alt="Slide du pitch : une séance avec le kiné puis six jours seul, avec les chiffres de non-observance — 76 % des patients ne font pas tous leurs exercices, 1 sur 4 fait encore le bon geste après deux semaines, 23 % de nouvelle rupture du croisé.">
+        <figcaption>Le cadrage du problème, construit à partir de la littérature clinique (sondage Ohio State 2026, Faber et coll. 2015, Wiggins et coll. 2016).</figcaption>
+      </figure>
+
+      <ul class="what">
+        <li>Détection de pose par webcam, angle du genou calculé en direct, détection automatique des répétitions</li>
+        <li>Seuils d'acceptation calculés statistiquement sur la vidéo de référence du kinésithérapeute, et non fixés à la main</li>
+        <li>Analyse biomécanique OpenSim, avec repli automatique si le service ne répond pas dans les 20 secondes</li>
+        <li>Synthèse de séance générée pour le praticien, avec repli sans IA en cas d'erreur ou de quota atteint</li>
+      </ul>
+
+      <p class="note">Mon rôle : responsable du pitch et de la démonstration — cadrage chiffré du problème, construction de l'argumentaire, passage devant le jury ; contribution au volet technique.</p>
+    </div>
+  </article>
 
   <hr>
 
