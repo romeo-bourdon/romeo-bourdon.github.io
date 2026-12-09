@@ -50,6 +50,8 @@ hr{border:0;border-top:1px solid var(--line);margin:44px 0}
 .finding b{font-weight:600}
 figure{margin:22px 0 0}
 figure img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line);border-radius:3px;background:#fff}
+figure.team{max-width:460px}
+figure.team img{border-radius:4px}
 figcaption{font-size:13px;color:var(--muted);margin-top:8px;font-family:var(--mono);line-height:1.45}
 .what{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:7px;font-size:15px}
 .what li{padding-left:19px;position:relative}
@@ -155,21 +157,33 @@ footer{margin-top:54px;padding-top:22px;border-top:1px solid var(--line);font-si
       <h2>PhysioLink — corriger le geste entre deux séances de kiné</h2>
       <p class="tagline">Vibe Coding Arena II · Tech for Good, EuraTechnologies · décembre 2026 · 48 h</p>
 
-      <p class="finding"><b>76 % des patients ne font pas tous leurs exercices à domicile, et deux semaines après la démonstration un sur quatre seulement fait encore le bon geste.</b> PhysioLink filme l'exercice de référence chez le kiné, puis guide le patient chez lui par la caméra : angle du genou en direct, validation de chaque répétition, et synthèse automatique renvoyée au praticien.</p>
+      <p class="finding"><b>76 % des patients ne font pas tous leurs exercices à domicile, et deux semaines après la démonstration un sur quatre seulement fait encore le bon geste.</b> Le kinésithérapeute filme le mouvement de référence au cabinet ; la caméra guide ensuite le patient chez lui, valide chaque répétition contre cette référence et renvoie la séance au praticien. Pas de capteur à acheter : un téléphone suffit.</p>
 
       <figure>
-        <img src="physiolink.png" alt="Slide du pitch : une séance avec le kiné puis six jours seul, avec les chiffres de non-observance — 76 % des patients ne font pas tous leurs exercices, 1 sur 4 fait encore le bon geste après deux semaines, 23 % de nouvelle rupture du croisé.">
-        <figcaption>Le cadrage du problème, construit à partir de la littérature clinique (sondage Ohio State 2026, Faber et coll. 2015, Wiggins et coll. 2016).</figcaption>
+        <img src="physiolink.png" alt="Tableau de bord du kinésithérapeute : score de séance 84 sur 100, 3 séries sur 3 validées, 30 répétitions validées et 2 refusées, écart à la référence détaillé — descend 2° moins bas, genou à 97° contre 95° pour une tolérance de ±10°, 19 % plus rapide — et courbe d'angle du patient superposée à la référence filmée.">
+        <figcaption>Ce que voit le kiné après la séance : score, répétitions refusées, et l'écart au geste de référence chiffré en degrés, avec sa tolérance.</figcaption>
       </figure>
 
       <ul class="what">
-        <li>Détection de pose par webcam, angle du genou calculé en direct, détection automatique des répétitions</li>
+        <li>Détection de pose par webcam, angle du genou calculé en direct, répétitions détectées automatiquement</li>
         <li>Seuils d'acceptation calculés statistiquement sur la vidéo de référence du kinésithérapeute, et non fixés à la main</li>
+        <li>Chaque écart est rendu interprétable : « descend 2° moins bas », « 19 % plus rapide », assorti de sa tolérance</li>
         <li>Analyse biomécanique OpenSim, avec repli automatique si le service ne répond pas dans les 20 secondes</li>
         <li>Synthèse de séance générée pour le praticien, avec repli sans IA en cas d'erreur ou de quota atteint</li>
       </ul>
 
-      <p class="note">Mon rôle : responsable du pitch et de la démonstration — cadrage chiffré du problème, construction de l'argumentaire, passage devant le jury ; contribution au volet technique.</p>
+      <div class="links">
+        <a class="primary" href="https://vc-2-roan.vercel.app/">Site de démonstration</a>
+        <a href="https://youtu.be/wnkgxCDs23k">Vidéo de démonstration</a>
+        <a href="https://vc-2-roan.vercel.app/pitch/physiolink-pitch.pdf">Pitch (PDF)</a>
+      </div>
+
+      <figure class="team">
+        <img src="physiolink-equipe.jpg" alt="L'équipe de cinq devant le mur végétal d'EuraTechnologies à la fin du hackathon.">
+        <figcaption>L'équipe à EuraTechnologies, au terme des 48 heures.</figcaption>
+      </figure>
+
+      <p class="note">Mon rôle : responsable du pitch et de la démonstration — cadrage chiffré du problème à partir de la littérature clinique, construction de l'argumentaire, passage devant le jury ; contribution au volet technique.</p>
     </div>
   </article>
 
